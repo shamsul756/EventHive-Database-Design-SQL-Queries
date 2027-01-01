@@ -64,7 +64,7 @@ ORDER BY e.id ASC;
 
 ![event_with_no booking](image-5.png)
 
-> **Check:** Event 7 has only a cancelled booking, so it is not listed.
+
 
 ### 3️⃣ Available tech events
 
@@ -85,7 +85,7 @@ ORDER BY e.date ASC, e.id ASC;
 
 ![available](image-6.png)
 
-> **Check:** Event 9 is in the `Technology` category, which is different from `tech`.
+
 
 ### 4️⃣ Ticket sales and revenue
 
@@ -107,5 +107,3 @@ ORDER BY revenue DESC, e.id ASC;
 ```
 
 ![Ticket sales and revenue](image-7.png)
-
-> **Check:** Only event 1 has more than two confirmed bookings.
